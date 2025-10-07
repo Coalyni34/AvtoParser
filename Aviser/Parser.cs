@@ -23,12 +23,15 @@ public class Parser
 {
     static string BaseUrl = "https://www.avito.ru/all?bt=1&cd=1";
     public List<Good> ParseGoods(string query, int count, bool isDostavka)
-    {
-        var driver = new FirefoxDriver();
+    {        
+        var firefoxOptions = new FirefoxOptions();
+        firefoxOptions.AddArguments("--headless");
+        var driver = new FirefoxDriver(firefoxOptions);
+
         try
         {
             var allGoods = new List<Good>();
-            for (int i = 0; i < count; i++)
+            for (int i = 1; i < count + 1; i++)
             {
                 var address = BuildRequestUrl(query, i, isDostavka);
 
@@ -37,8 +40,7 @@ public class Parser
 
                 var newGoods = ParseGoodsFromHtml(driver.PageSource);
                 allGoods.AddRange(newGoods);
-
-                Thread.Sleep(TimeSpan.FromSeconds(20));
+                Thread.Sleep(TimeSpan.FromSeconds(10));
             }
 
             return allGoods;

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Aviser")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2f0f4de6d127ab6584d5eeaae99471adc06412b1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+181ea559137da85bc8dd40610ae8c1d76cd8d13b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Aviser")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Aviser")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
