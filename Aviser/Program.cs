@@ -26,7 +26,7 @@
         Console.WriteLine(msg);
 
         short choice = Convert.ToInt16(Console.ReadLine());
-        short[] choices = new short[] { 1, 2, 3, 4, 5, 6};
+        short[] choices = { 1, 2, 3, 4, 5, 6};
         if (choices.Contains(choice))
         {
             switch (choice)
@@ -162,7 +162,7 @@
             goods = parser.ParseGoods(request.ToLower(), count, isDost);
             Console.WriteLine($"Найдено товаров: {goods.Count}");
             CsvExporter csvExporter = new CsvExporter();
-            csvExporter.ExportGoodsToCsv(goods, "goods.csv");
+            csvExporter.ExportGoodsToCsv(goods, $"goods_{DateTime.Now}.csv");
         }
         else
         {

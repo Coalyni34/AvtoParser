@@ -21,7 +21,7 @@ public class Good
 }
 public class Parser
 {
-    static string BaseUrl = "https://www.avito.ru/all?bt=1&cd=1";
+    static string BaseUrl = "https://www.avito.ru/tver/vakansii?cd=1";
     public List<Good> ParseGoods(string query, int count, bool isDostavka)
     {        
         var firefoxOptions = new FirefoxOptions();
@@ -40,7 +40,7 @@ public class Parser
 
                 var newGoods = ParseGoodsFromHtml(driver.PageSource);
                 allGoods.AddRange(newGoods);
-                Thread.Sleep(TimeSpan.FromSeconds(10));
+                Thread.Sleep(TimeSpan.FromSeconds(5));
             }
 
             return allGoods;

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/media/coalyni/TrueOmm/Aviser/Aviser/Aviser.csproj": {}
+    "/run/media/coalyni/Ommi/Aviser/Aviser/Aviser.csproj": {}
   },
   "projects": {
-    "/media/coalyni/TrueOmm/Aviser/Aviser/Aviser.csproj": {
+    "/run/media/coalyni/Ommi/Aviser/Aviser/Aviser.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/media/coalyni/TrueOmm/Aviser/Aviser/Aviser.csproj",
+        "projectUniqueName": "/run/media/coalyni/Ommi/Aviser/Aviser/Aviser.csproj",
         "projectName": "Aviser",
-        "projectPath": "/media/coalyni/TrueOmm/Aviser/Aviser/Aviser.csproj",
+        "projectPath": "/run/media/coalyni/Ommi/Aviser/Aviser/Aviser.csproj",
         "packagesPath": "/home/coalyni/.nuget/packages/",
-        "outputPath": "/media/coalyni/TrueOmm/Aviser/Aviser/obj/",
+        "outputPath": "/run/media/coalyni/Ommi/Aviser/Aviser/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/coalyni/.nuget/NuGet/NuGet.Config"
@@ -20,7 +20,7 @@
           "net9.0"
         ],
         "sources": {
-          "/usr/lib/dotnet/library-packs": {},
+          "/usr/lib64/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -70,7 +70,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/9.0.110/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/lib64/dotnet/sdk/9.0.113/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
